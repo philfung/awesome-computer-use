@@ -26,6 +26,7 @@ Highly opinionated, focus on quality vs quantity.
 * [Sprocket](https://github.com/christopherrobertbrooks-tech/sprocket-assistant) - A voice assistant that works your Android phone for you: it opens apps, taps, types and reads back what it found, with approval prompts for recognized sensitive actions like sending or buying. Experimental beta. Claude, DeepSeek, OpenAI, or your own private model.
 * [TODO for AI](https://github.com/todoforai/edge) - MIT-licensed agent runtime that runs on your own machine and drives your real logged-in browser (via extension), shell and files, with any model (Claude, GPT, Gemini, Grok, Ollama).
 * [Thursday](https://github.com/cgoinglove/thursday) - MIT-licensed, open-source voice assistant for macOS: a live call on GPT-Live hands work to background agents that drive a real browser and a shell while the conversation continues.
+* [UCU (Universal Computer Use)](https://github.com/betoxf/universal-computer-use) - Apache-2.0 MCP server for computer use on macOS: agents read and operate real apps through the accessibility tree in the background, without moving the pointer or taking window focus. Built on Vercel Labs' agent-desktop.
 * [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) - WeChat automation via multimodal AI vision. No protocol hacking, operates through UI. Features memory system, digital twin, smart home skills.
 
 ## Papers
