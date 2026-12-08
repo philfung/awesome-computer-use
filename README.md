@@ -29,6 +29,8 @@ Highly opinionated, focus on quality vs quantity.
 
 ## Papers
 * [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) ([code](https://github.com/reacher-z/ClawBench)) ([project](https://claw-bench.com/)) (*UBC, Vector Institute, UWaterloo*) (04/26)
+* [OpenCUA: Open Foundations for Computer-Use Agents](https://arxiv.org/abs/2508.09123) ([code](https://github.com/xlang-ai/OpenCUA)) ([project](https://opencua.xlang.ai/)) (*HKU, XLANG Lab*) (08/25)
+* [ShowUI: One Vision-Language-Action Model for GUI Visual Agent](https://arxiv.org/abs/2411.17465) ([code](https://github.com/showlab/ShowUI)) (*NUS, Microsoft*) (06/25)
 * [WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning](https://arxiv.org/html/2411.02337v1) (*Tsinghua U*) (11/24)
 * [Anthropic Claude Computer Use API](https://docs.anthropic.com/en/docs/build-with-claude/computer-use) (*Anthropic*) (10/24)
 * [OmniParser for Pure Vision Based GUI Agent](https://microsoft.github.io/OmniParser/) ([code](https://github.com/microsoft/OmniParser)) (*Microsoft*) (08/24)
