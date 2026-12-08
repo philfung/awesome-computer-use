@@ -27,6 +27,8 @@ Highly opinionated, focus on quality vs quantity.
 * [UCU (Universal Computer Use)](https://github.com/betoxf/universal-computer-use) ★ 3 - Apache-2.0 MCP server for computer use on macOS: agents read and operate real apps through the accessibility tree in the background, without moving the pointer or taking window focus. Built on Vercel Labs' agent-desktop.
 * [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) ★ 165 - WeChat automation via multimodal AI vision. No protocol hacking, operates through UI. Features memory system, digital twin, smart home skills.
 
+*Number of GitHub stars as of 12/08/2026.*
+
 ## Papers
 * [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) ([code](https://github.com/reacher-z/ClawBench)) ([project](https://claw-bench.com/)) (*UBC, Vector Institute, UWaterloo*) (04/26)
 * [OpenCUA: Open Foundations for Computer-Use Agents](https://arxiv.org/abs/2508.09123) ([code](https://github.com/xlang-ai/OpenCUA)) ([project](https://opencua.xlang.ai/)) (*HKU, XLANG Lab*) (08/25)
