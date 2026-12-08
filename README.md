@@ -11,6 +11,7 @@ Highly opinionated, focus on quality vs quantity.
 ## Frameworks
 
 * [Agent QA](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile regression tests, with execution memory and UI-change adaptation.
+* [computer-use-linux](https://github.com/m3lonxd/computer-use-linux) - MIT-licensed CLI, 32-tool MCP server, and HTTP/skill toolkit for Linux (Wayland/X11), Windows, and macOS: AT-SPI/UIA/AX identity-proof refs, 0.1s PipeWire screenshots, batched `--after` diffs, live terminal reading/typing, and parallel agents with distinct visible cursors.
 * [deskwright](https://github.com/tristanmuzzu/deskwright) - Apache-2.0 MCP server for computer use on a real GNOME/Wayland Linux desktop: presses widgets through their AT-SPI accessibility actions instead of pixel coordinates, and can run on a headless GNOME session on a virtual monitor so it never takes the user's screen.
 * [easi.run](https://github.com/julianosig/easi.run) - AGPL-3.0-only self-hosted Chrome for AI agents via MCP/REST, with live viewing, encrypted profiles and human takeover for logins, 2FA and approvals.
 * [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent) - MIT-licensed agent that lets any OpenAI-compatible vision model use a real iPhone: it sees the screen through AirPlay mirroring and taps, swipes and types through an ESP32-S3 plugged in as a USB mouse and keyboard, with no Mac, developer account or jailbreak.
