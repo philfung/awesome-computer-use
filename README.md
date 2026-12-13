@@ -4,7 +4,7 @@ Highly opinionated, focus on quality vs quantity.
 
 ## Frameworks
 
-*🔴 target · 🟣 interface · 🟨 host · 🟧 method · 🟢 license. Method: a11y = accessibility tree, pixel = screenshots/coordinates, structured = DOM/CDP/element refs.*
+*🔴 target · 🟣 interface · 🟨 host · 🟧 method · 🟢 license.*
 
 * **[Agent QA](https://github.com/vostride/agent-qa) ★ 838** - Self-improving QA agent for natural-language web and mobile regression tests, with execution memory and UI-change adaptation. 🔴 web+mobile 🟣 test-harness 🟢 FSL
 * **[computer-use-linux](https://github.com/m3lonxd/computer-use-linux) ★ 13** - CLI, 32-tool MCP server, and HTTP/skill toolkit for Linux (Wayland/X11), Windows, and macOS: AT-SPI/UIA/AX identity-proof refs, 0.1s PipeWire screenshots, batched `--after` diffs, live terminal reading/typing, and parallel agents with distinct visible cursors. 🔴 Linux+Windows+macOS 🟣 MCP+CLI+HTTP 🟨 local 🟧 a11y+pixel 🟢 MIT
