@@ -33,6 +33,7 @@ Highly opinionated, focus on quality vs quantity.
 *Number of GitHub stars as of 12/13/2026.*
 
 ## Papers
+* [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) ([code](https://github.com/aiming-lab/WebHarbor)) (*UNC-Chapel Hill, Microsoft et al.*) (11/26)
 * [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) ([code](https://github.com/reacher-z/ClawBench)) ([project](https://claw-bench.com/)) (*UBC, Vector Institute, UWaterloo*) (04/26, cited by 56)
 * [OpenCUA: Open Foundations for Computer-Use Agents](https://arxiv.org/abs/2508.09123) ([code](https://github.com/xlang-ai/OpenCUA)) ([project](https://opencua.xlang.ai/)) (*HKU, XLANG Lab*) (08/25, cited by 306)
 * [ShowUI: One Vision-Language-Action Model for GUI Visual Agent](https://arxiv.org/abs/2411.17465) ([code](https://github.com/showlab/ShowUI)) (*NUS, Microsoft*) (06/25, cited by 372)
