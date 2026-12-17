@@ -8,7 +8,7 @@ Highly opinionated, focus on quality vs quantity.
 |---|---|---|---|---|---|---|
 | [Agent&nbsp;QA](https://github.com/vostride/agent-qa) | ★841 | web+mobile | test-harness | — | — | FSL |
 | [computer-use-<br>linux](https://github.com/m3lonxd/computer-use-linux) | ★14 | Linux+Windows+Mac | MCP+CLI+HTTP | local | a11y+pixel | MIT |
-| [computer-use-<br>mini](https://github.com/joenayer/computer-use-mini) | ★5 | Linux+Windows+Mac | MCP+CLI | local | a11y+DOM+pixel | MIT |
+| [computer-use-mini](https://github.com/joenayer/computer-use-mini) | ★5 | Linux+Windows+Mac | MCP+CLI | local | a11y+DOM+pixel | MIT |
 | [deskwright](https://github.com/tristanmuzzu/deskwright) | ★14 | Linux | MCP | local | a11y | Apache |
 | [easi.run](https://github.com/julianosig/easi.run) | ★210 | Chrome | MCP+REST | self-hosted | — | AGPL |
 | [ESP32&nbsp;iPhone<br>Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | ★6,231 | iPhone | — | local-real-phone | pixel | MIT |
@@ -24,7 +24,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Openpals](https://github.com/borjasolerme/Openpals) | ★10 | desktop | chat | self-hosted | a11y+pixel | Apache |
 | [OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse) | ★183 | Android | — | on-device | a11y+pixel | MIT |
 | [Openwork](https://github.com/accomplish-ai/coworker) | ★10,756 | desktop | — | — | — | MIT |
-| [optics-<br>framework](https://github.com/mozarkai/optics-framework) | ★605 | mobile+web+TV | MCP | real-devices | pixel | Apache |
+| [optics-framework](https://github.com/mozarkai/optics-framework) | ★605 | mobile+web+TV | MCP | real-devices | pixel | Apache |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent) | ★6 | Windows | — | — | a11y+OCR | Apache |
 | [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
 | [starfall](https://github.com/isonlycoolie/starfall) | ★2 | Windows+Mac | voice+text | — | a11y | Apache-2.0 |
