@@ -7,11 +7,11 @@ Highly opinionated, focus on quality vs quantity.
 | Name | Github Stars | Target | Interface | Host | Method | License |
 |---|---|---|---|---|---|---|
 | [Agent&nbsp;QA](https://github.com/vostride/agent-qa) | ★841 | web+mobile | test-harness | — | — | FSL |
-| [computer-use-<br>linux](https://github.com/m3lonxd/computer-use-linux) | ★14 | Linux+Windows+Mac | MCP+CLI+HTTP | local | a11y+pixel | MIT |
+| [computer-use-linux](https://github.com/m3lonxd/computer-use-linux) | ★14 | Linux+Windows+Mac | MCP+CLI+HTTP | local | a11y+pixel | MIT |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | ★5 | Linux+Windows+Mac | MCP+CLI | local | a11y+DOM+pixel | MIT |
 | [deskwright](https://github.com/tristanmuzzu/deskwright) | ★14 | Linux | MCP | local | a11y | Apache |
 | [easi.run](https://github.com/julianosig/easi.run) | ★210 | Chrome | MCP+REST | self-hosted | — | AGPL |
-| [ESP32&nbsp;iPhone<br>Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | ★6,231 | iPhone | — | local-real-phone | pixel | MIT |
+| [ESP32&nbsp;iPhone&nbsp;Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | ★6,231 | iPhone | — | local&nbsp;real&nbsp;phone | pixel | MIT |
 | [Fazm](https://github.com/mediar-ai/fazm) | ★359 | Mac | voice | — | a11y | MIT |
 | [Glass](https://github.com/Ntarasiuk/glass) | ★285 | Mac+Windows+Linux | MCP | — | pixel+a11y | MIT |
 | [gripui](https://github.com/DO-SAY-GO/gripui) | ★0 | Chrome+Firefox | CLI+MCP | — | structured | Proprietary |
@@ -19,7 +19,7 @@ Highly opinionated, focus on quality vs quantity.
 | [kumoba](https://github.com/Parassharmaa/kumoba) | ★5 | desktop-VM | CLI+MCP | sandbox | pixel+a11y | Apache |
 | [localdive](https://github.com/EschatiaLabs/localdive) | ★385 | Windows+Mac+Linux | MCP | local | pixel+voice | Apache |
 | [Lookma](https://github.com/liuyoshio/lookma) | ★2 | Mac | MCP+voice | — | a11y | MIT |
-| [Manina](https://github.com/Manina-AI/manina) | ★269 | iPhone+Android | CLI+MCP | local-real-phone | pixel | BUSL |
+| [Manina](https://github.com/Manina-AI/manina) | ★269 | iPhone+Android | CLI+MCP | local&nbsp;real&nbsp;phone | pixel | BUSL |
 | [Mobilebox](https://github.com/mobilebox-dev/mobilebox) | ★2 | Android+iOS-simulator | MCP+REST | cloud | structured | MIT |
 | [Openpals](https://github.com/borjasolerme/Openpals) | ★10 | desktop | chat | self-hosted | a11y+pixel | Apache |
 | [OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse) | ★183 | Android | — | on-device | a11y+pixel | MIT |
@@ -32,7 +32,7 @@ Highly opinionated, focus on quality vs quantity.
 | [TestMu&nbsp;Embody](https://github.com/LambdaTest/embody) | ★109 | iOS+Android+Mac+Linux | MCP | cloud | pixel+a11y | Apache |
 | [TODO&nbsp;for&nbsp;AI](https://github.com/todoforai/edge) | ★86 | browser | extension | local | — | MIT |
 | [Thursday](https://github.com/cgoinglove/thursday-agent) | ★60 | Mac | voice | — | — | MIT |
-| [UCU&nbsp;(Universal<br>Computer&nbsp;Use)](https://github.com/betoxf/universal-computer-use) | ★4 | Mac | MCP | local-background | a11y | Apache |
+| [UCU&nbsp;(Universal&nbsp;Computer&nbsp;Use)](https://github.com/betoxf/universal-computer-use) | ★4 | Mac | MCP | local&nbsp;background | a11y | Apache |
 | [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) | ★169 | Mac | — | — | pixel | MIT |
 
 *Number of GitHub stars as of 12/17/2026.*
@@ -41,8 +41,8 @@ Highly opinionated, focus on quality vs quantity.
 | Name | Date | Citations | Code | Authors |
 |---|---|---|---|---|
 | [WebHarbor:&nbsp;Docking&nbsp;Real&nbsp;Websites&nbsp;for&nbsp;Evolving&nbsp;GUI&nbsp;Agent&nbsp;Environments](https://arxiv.org/abs/2611.03634) | 11/26 | — | ([code](https://github.com/aiming-lab/WebHarbor)) | UNC-Chapel&nbsp;Hill,&nbsp;Microsoft&nbsp;et&nbsp;al. |
-| [ClawBench:&nbsp;Can&nbsp;AI&nbsp;Agents&nbsp;Complete&nbsp;Everyday&nbsp;Online&nbsp;Tasks?](https://arxiv.org/abs/2604.08523) | 04/26 | ★56 | ([code](https://github.com/reacher-z/ClawBench)) ([project](https://claw-bench.com/)) | UBC,&nbsp;Vector&nbsp;Institute,&nbsp;UWaterloo |
-| [OpenCUA:&nbsp;Open&nbsp;Foundations&nbsp;for&nbsp;Computer-Use&nbsp;Agents](https://arxiv.org/abs/2508.09123) | 08/25 | ★314 | ([code](https://github.com/xlang-ai/OpenCUA)) ([project](https://opencua.xlang.ai/)) | HKU,&nbsp;XLANG&nbsp;Lab |
+| [ClawBench:&nbsp;Can&nbsp;AI&nbsp;Agents&nbsp;Complete&nbsp;Everyday&nbsp;Online&nbsp;Tasks?](https://arxiv.org/abs/2604.08523) | 04/26 | ★56 | ([code](https://github.com/reacher-z/ClawBench))&nbsp;([project](https://claw-bench.com/)) | UBC,&nbsp;Vector&nbsp;Institute,&nbsp;UWaterloo |
+| [OpenCUA:&nbsp;Open&nbsp;Foundations&nbsp;for&nbsp;Computer-Use&nbsp;Agents](https://arxiv.org/abs/2508.09123) | 08/25 | ★314 | ([code](https://github.com/xlang-ai/OpenCUA))&nbsp;([project](https://opencua.xlang.ai/)) | HKU,&nbsp;XLANG&nbsp;Lab |
 | [ShowUI:&nbsp;One&nbsp;Vision-Language-Action&nbsp;Model&nbsp;for&nbsp;GUI&nbsp;Visual&nbsp;Agent](https://arxiv.org/abs/2411.17465) | 06/25 | ★372 | ([code](https://github.com/showlab/ShowUI)) | NUS,&nbsp;Microsoft |
 | [WebRL:&nbsp;Training&nbsp;LLM&nbsp;Web&nbsp;Agents&nbsp;via&nbsp;Self-Evolving&nbsp;Online&nbsp;Curriculum&nbsp;Reinforcement&nbsp;Learning](https://arxiv.org/html/2411.02337v1) | 11/24 | ★410 | — | Tsinghua&nbsp;U |
 | [Anthropic&nbsp;Claude&nbsp;Computer&nbsp;Use&nbsp;API](https://docs.anthropic.com/en/docs/build-with-claude/computer-use) | 10/24 | — | — | Anthropic |
