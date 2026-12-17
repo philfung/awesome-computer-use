@@ -38,20 +38,22 @@ Highly opinionated, focus on quality vs quantity.
 *Number of GitHub stars as of 12/17/2026.*
 
 ## Papers
-* [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) ([code](https://github.com/aiming-lab/WebHarbor)) (*UNC-Chapel Hill, Microsoft et al.*) (11/26)
-* [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) ([code](https://github.com/reacher-z/ClawBench)) ([project](https://claw-bench.com/)) (*UBC, Vector Institute, UWaterloo*) (04/26, cited by 56)
-* [OpenCUA: Open Foundations for Computer-Use Agents](https://arxiv.org/abs/2508.09123) ([code](https://github.com/xlang-ai/OpenCUA)) ([project](https://opencua.xlang.ai/)) (*HKU, XLANG Lab*) (08/25, cited by 314)
-* [ShowUI: One Vision-Language-Action Model for GUI Visual Agent](https://arxiv.org/abs/2411.17465) ([code](https://github.com/showlab/ShowUI)) (*NUS, Microsoft*) (06/25, cited by 372)
-* [WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning](https://arxiv.org/html/2411.02337v1) (*Tsinghua U*) (11/24, cited by 410)
-* [Anthropic Claude Computer Use API](https://docs.anthropic.com/en/docs/build-with-claude/computer-use) (*Anthropic*) (10/24)
-* [OmniParser for Pure Vision Based GUI Agent](https://microsoft.github.io/OmniParser/) ([code](https://github.com/microsoft/OmniParser)) (*Microsoft*) (08/24, cited by 301)
-* [ECLAIR: Enterprise sCaLe AI for woRkflows](https://hazyresearch.stanford.edu/blog/2024-05-18-eclair)([code](https://github.com/HazyResearch/eclair-agents)) (*Stanford U*) (05/24)
-* [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://os-world.github.io/) ([code](https://github.com/xlang-ai/OSWorld)) (*HKU*) (05/24, cited by 2,239)
-* [Ferret-UI: Grounded Mobile UI Understanding with Multimodal LLMs](https://arxiv.org/abs/2404.05719) ([code](https://github.com/apple/ml-ferret/tree/main/ferretui)) (*Apple*) (04/24, cited by 289)
-* [SeeAct: GPT-4V(ision) is a Generalist Web Agent, if Grounded](https://osu-nlp-group.github.io/SeeAct/) ([code](https://github.com/OSU-NLP-Group/SeeAct)) (*OSU*) (01/24, cited by 800)
-* [CogAgent: A Visual Language Model for GUI Agents](https://github.com/THUDM/CogVLM2) (*ZhiPu*)(12/23, cited by 1,152)
-* [AppAgent: Multimodal Agents as Smartphone Users](https://appagent-official.github.io/) ([code](https://github.com/mnotgod96/AppAgent)) (*TenCent*) (12/23, cited by 701)
-* [SoM : Set-of-Mark Prompting Unleashes Extraordinary Visual Grounding in GPT-4V](https://som-gpt4v.github.io/) ([code](https://github.com/microsoft/SoM)) (*Microsoft*) (10/23, cited by 1,057)
+| Name | Date | Citations | Code | Authors |
+|---|---|---|---|---|
+| [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) | 11/26 | — | ([code](https://github.com/aiming-lab/WebHarbor)) | UNC-Chapel&nbsp;Hill,&nbsp;Microsoft&nbsp;et&nbsp;al. |
+| [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) | 04/26 | ★56 | ([code](https://github.com/reacher-z/ClawBench)) ([project](https://claw-bench.com/)) | UBC,&nbsp;Vector&nbsp;Institute,&nbsp;UWaterloo |
+| [OpenCUA: Open Foundations for Computer-Use Agents](https://arxiv.org/abs/2508.09123) | 08/25 | ★314 | ([code](https://github.com/xlang-ai/OpenCUA)) ([project](https://opencua.xlang.ai/)) | HKU,&nbsp;XLANG&nbsp;Lab |
+| [ShowUI: One Vision-Language-Action Model for GUI Visual Agent](https://arxiv.org/abs/2411.17465) | 06/25 | ★372 | ([code](https://github.com/showlab/ShowUI)) | NUS,&nbsp;Microsoft |
+| [WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning](https://arxiv.org/html/2411.02337v1) | 11/24 | ★410 | — | Tsinghua&nbsp;U |
+| [Anthropic Claude Computer Use API](https://docs.anthropic.com/en/docs/build-with-claude/computer-use) | 10/24 | — | — | Anthropic |
+| [OmniParser for Pure Vision Based GUI Agent](https://microsoft.github.io/OmniParser/) | 08/24 | ★301 | ([code](https://github.com/microsoft/OmniParser)) | Microsoft |
+| [ECLAIR: Enterprise sCaLe AI for woRkflows](https://hazyresearch.stanford.edu/blog/2024-05-18-eclair) | 05/24 | — | ([code](https://github.com/HazyResearch/eclair-agents)) | Stanford&nbsp;U |
+| [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://os-world.github.io/) | 05/24 | ★2,239 | ([code](https://github.com/xlang-ai/OSWorld)) | HKU |
+| [Ferret-UI: Grounded Mobile UI Understanding with Multimodal LLMs](https://arxiv.org/abs/2404.05719) | 04/24 | ★289 | ([code](https://github.com/apple/ml-ferret/tree/main/ferretui)) | Apple |
+| [SeeAct: GPT-4V(ision) is a Generalist Web Agent, if Grounded](https://osu-nlp-group.github.io/SeeAct/) | 01/24 | ★800 | ([code](https://github.com/OSU-NLP-Group/SeeAct)) | OSU |
+| [CogAgent: A Visual Language Model for GUI Agents](https://github.com/THUDM/CogVLM2) | 12/23 | ★1,152 | — | ZhiPu |
+| [AppAgent: Multimodal Agents as Smartphone Users](https://appagent-official.github.io/) | 12/23 | ★701 | ([code](https://github.com/mnotgod96/AppAgent)) | TenCent |
+| [SoM : Set-of-Mark Prompting Unleashes Extraordinary Visual Grounding in GPT-4V](https://som-gpt4v.github.io/) | 10/23 | ★1,057 | ([code](https://github.com/microsoft/SoM)) | Microsoft |
 
 # Talks
 * [LLMs as Computer Users: An Overview](https://www.figma.com/deck/rsWK4sRl0dOahG59bfMhql)
