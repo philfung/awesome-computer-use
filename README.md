@@ -34,6 +34,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Thursday](https://github.com/cgoinglove/thursday-agent) | ★60 | Mac | voice | — | — | MIT |
 | [Universal&nbsp;Computer&nbsp;Use](https://github.com/betoxf/universal-computer-use) | ★4 | Mac | MCP | local&nbsp;background | a11y | Apache |
 | [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) | ★169 | Mac | — | — | pixel | MIT |
+| [Windive](https://github.com/keinemhier1-sys/windive) | ★0 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
 
 *Number of GitHub stars as of 12/17/2026.*
 
