@@ -22,7 +22,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Manina](https://github.com/Manina-AI/manina) | ★269 | iPhone+Android | CLI+MCP | local&nbsp;real&nbsp;phone | pixel | BUSL |
 | [Mobilebox](https://github.com/mobilebox-dev/mobilebox) | ★2 | Android+iOS-simulator | MCP+REST | cloud | structured | MIT |
 | [Muse&nbsp;Phone&nbsp;Relay](https://github.com/zhang1564253869/phone-relay) | ★53 | Android | CLI+HTTP | self-hosted | a11y | MIT |
-| [OpenDive](https://github.com/elreco/opendive) | ★68 | Windows+Mac+Linux | MCP+voice+text | local | a11y+pixel | MIT |
+| [OpenDive](https://github.com/elreco/opendive) | ★73 | Windows+Mac+Linux | MCP+voice+text | local | a11y+pixel | MIT |
 | [Openpals](https://github.com/borjasolerme/Openpals) | ★10 | desktop | chat | self-hosted | a11y+pixel | Apache |
 | [OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse) | ★183 | Android | — | on-device | a11y+pixel | MIT |
 | [Openwork](https://github.com/accomplish-ai/coworker) | ★10,756 | desktop | — | — | — | MIT |
