@@ -21,6 +21,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Lookma](https://github.com/liuyoshio/lookma) | ★2 | Mac | MCP+voice | — | a11y | MIT |
 | [Manina](https://github.com/Manina-AI/manina) | ★269 | iPhone+Android | CLI+MCP | local&nbsp;real&nbsp;phone | pixel | BUSL |
 | [Mobilebox](https://github.com/mobilebox-dev/mobilebox) | ★2 | Android+iOS-simulator | MCP+REST | cloud | structured | MIT |
+| [Muse&nbsp;Phone&nbsp;Relay](https://github.com/zhang1564253869/phone-relay) | ★53 | Android | CLI+HTTP | self-hosted | a11y | MIT |
 | [Openpals](https://github.com/borjasolerme/Openpals) | ★10 | desktop | chat | self-hosted | a11y+pixel | Apache |
 | [OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse) | ★183 | Android | — | on-device | a11y+pixel | MIT |
 | [Openwork](https://github.com/accomplish-ai/coworker) | ★10,756 | desktop | — | — | — | MIT |
