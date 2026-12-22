@@ -35,8 +35,8 @@ Highly opinionated, focus on quality vs quantity.
 | [starfall](https://github.com/isonlycoolie/starfall) | ★2 | Windows+Mac | voice+text | — | a11y | Apache-2.0 |
 | [Swai](https://github.com/shuwei-ai/swai) | ★72 | HarmonyOS | — | on-device | structured+OCR | Apache |
 | [TestMu&nbsp;Embody](https://github.com/LambdaTest/embody) | ★109 | iOS+Android+Mac+Linux | MCP | cloud | pixel+a11y | Apache |
-| [TODO&nbsp;for&nbsp;AI](https://github.com/todoforai/edge) | ★86 | browser | extension | local | — | MIT |
 | [Thursday](https://github.com/cgoinglove/thursday-agent) | ★60 | Mac | voice | — | — | MIT |
+| [TODO&nbsp;for&nbsp;AI](https://github.com/todoforai/edge) | ★86 | browser | extension | local | — | MIT |
 | [Universal&nbsp;Computer&nbsp;Use](https://github.com/betoxf/universal-computer-use) | ★4 | Mac | MCP | local&nbsp;background | a11y | Apache |
 | [Updraft](https://github.com/supunsandeepa97/updraft) | ★0 | Windows | voice+text | local&nbsp;app,&nbsp;Gemini&nbsp;API&nbsp;key | a11y+pixel | MIT |
 | [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) | ★169 | Mac | — | — | pixel | MIT |
