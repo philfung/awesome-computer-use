@@ -7,7 +7,7 @@ Highly opinionated, focus on quality vs quantity.
 | Name | Github Stars | Target | Interface | Host | Method | License |
 |---|---|---|---|---|---|---|
 | [Agent&nbsp;QA](https://github.com/vostride/agent-qa) | ★841 | web+mobile | test-harness | — | — | FSL |
-| [Aglit](https://github.com/Aglit-AI/monorepo) | 7 | Mac+Windows | CLI+skill | real&nbsp;computers |  | AGPL+Apache (open&nbsp;core) |
+| [Aglit](https://github.com/Aglit-AI/monorepo) | ★7 | Mac+Windows | CLI+skill | real&nbsp;computers | — | AGPL+Apache (open&nbsp;core) |
 | [computer-use-linux](https://github.com/m3lonxd/computer-use-linux) | ★14 | Linux+Windows+Mac | MCP+CLI+HTTP | local | a11y+pixel | MIT |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | ★5 | Linux+Windows+Mac | MCP+CLI | local | a11y+DOM+pixel | MIT |
 | [deskwright](https://github.com/tristanmuzzu/deskwright) | ★14 | Linux | MCP | local | a11y | Apache |
