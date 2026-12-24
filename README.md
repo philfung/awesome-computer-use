@@ -10,6 +10,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Aglit](https://github.com/Aglit-AI/monorepo) | ★7 | Mac+Windows | CLI+skill | real&nbsp;computers | — | AGPL+Apache (open&nbsp;core) |
 | [computer-use-linux](https://github.com/m3lonxd/computer-use-linux) | ★14 | Linux+Windows+Mac | MCP+CLI+HTTP | local | a11y+pixel | MIT |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | ★5 | Linux+Windows+Mac | MCP+CLI | local | a11y+DOM+pixel | MIT |
+| [DeskHawk](https://github.com/zakky8/deskhawk) | ★2 | Windows | CLI+skill+MCP | local | a11y+OCR | MIT&nbsp;or&nbsp;Apache-2.0 |
 | [deskwright](https://github.com/tristanmuzzu/deskwright) | ★14 | Linux | MCP | local | a11y | Apache |
 | [easi.run](https://github.com/julianosig/easi.run) | ★210 | Chrome | MCP+REST | self-hosted | — | AGPL |
 | [ESP32&nbsp;iPhone&nbsp;Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | ★6,231 | iPhone | — | local&nbsp;real&nbsp;phone | pixel | MIT |
