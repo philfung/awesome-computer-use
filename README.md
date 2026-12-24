@@ -32,6 +32,7 @@ Highly opinionated, focus on quality vs quantity.
 | [PC&nbsp;Place](https://pc.place/guides/e2b-desktop-on-pc-place?utm_source=philfung-awesome-computer-use&utm_campaign=desktop) | — | Linux&nbsp;desktop-VM | REST+MCP+E2B&nbsp;Desktop&nbsp;SDK | cloud | pixel | Proprietary |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent) | ★6 | Windows | — | — | a11y+OCR | Apache |
 | [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
+| [Skydiving&nbsp;Windows](https://github.com/morningstarnasser/skydiving-windows) | ★1 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
 | [starfall](https://github.com/isonlycoolie/starfall) | ★2 | Windows+Mac | voice+text | — | a11y | Apache-2.0 |
 | [Swai](https://github.com/shuwei-ai/swai) | ★72 | HarmonyOS | — | on-device | structured+OCR | Apache |
 | [TestMu&nbsp;Embody](https://github.com/LambdaTest/embody) | ★109 | iOS+Android+Mac+Linux | MCP | cloud | pixel+a11y | Apache |
