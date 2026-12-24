@@ -19,7 +19,7 @@ Highly opinionated, focus on quality vs quantity.
 | [gripui](https://github.com/DO-SAY-GO/gripui) | ★0 | Chrome+Firefox | CLI+MCP | — | structured | Proprietary |
 | [Heliox&nbsp;OS](https://github.com/VyomKulshrestha/Heliox-OS) | ★70 | Windows+Mac+Linux | voice+text+MCP | local | a11y+OCR | MIT |
 | [ibara](https://github.com/MayberryDT/ibara) | ★15 | Linux | MCP | tailscale | — | MIT |
-| [Jester](https://github.com/Projectmonetspace/Jester) | ★0 | Windows+Linux+Mac+Android | app+CLI | local | a11y+pixel | Apache-2.0 |
+| [Jester](https://github.com/Projectmonetspace/Jester) | ★1 | Windows+Linux+Mac+Android | app+CLI | local | a11y+pixel | Apache-2.0 |
 | [kumoba](https://github.com/Parassharmaa/kumoba) | ★5 | desktop-VM | CLI+MCP | sandbox | pixel+a11y | Apache |
 | [localdive](https://github.com/EschatiaLabs/localdive) | ★385 | Windows+Mac+Linux | MCP | local | pixel+voice | Apache |
 | [Lookma](https://github.com/liuyoshio/lookma) | ★2 | Mac | MCP+voice | — | a11y | MIT |
@@ -34,8 +34,8 @@ Highly opinionated, focus on quality vs quantity.
 | [optics-framework](https://github.com/mozarkai/optics-framework) | ★605 | mobile+web+TV | MCP | real-devices | pixel | Apache |
 | [PC&nbsp;Place](https://pc.place/guides/e2b-desktop-on-pc-place?utm_source=philfung-awesome-computer-use&utm_campaign=desktop) | — | Linux&nbsp;desktop-VM | REST+MCP+E2B&nbsp;Desktop&nbsp;SDK | cloud | pixel | Proprietary |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent) | ★6 | Windows | — | — | a11y+OCR | Apache |
-| [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
 | [Skydiving&nbsp;Windows](https://github.com/morningstarnasser/skydiving-windows) | ★1 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
+| [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
 | [starfall](https://github.com/isonlycoolie/starfall) | ★2 | Windows+Mac | voice+text | — | a11y | Apache-2.0 |
 | [Swai](https://github.com/shuwei-ai/swai) | ★72 | HarmonyOS | — | on-device | structured+OCR | Apache |
 | [TestMu&nbsp;Embody](https://github.com/LambdaTest/embody) | ★109 | iOS+Android+Mac+Linux | MCP | cloud | pixel+a11y | Apache |
