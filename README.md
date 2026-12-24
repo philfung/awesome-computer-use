@@ -16,6 +16,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Fazm](https://github.com/mediar-ai/fazm) | ★359 | Mac | voice | — | a11y | MIT |
 | [Glass](https://github.com/Ntarasiuk/glass) | ★285 | Mac+Windows+Linux | MCP | — | pixel+a11y | MIT |
 | [gripui](https://github.com/DO-SAY-GO/gripui) | ★0 | Chrome+Firefox | CLI+MCP | — | structured | Proprietary |
+| [Heliox&nbsp;OS](https://github.com/VyomKulshrestha/Heliox-OS) | ★70 | Windows+Mac+Linux | voice+text+MCP | local | a11y+OCR | MIT |
 | [ibara](https://github.com/MayberryDT/ibara) | ★15 | Linux | MCP | tailscale | — | MIT |
 | [kumoba](https://github.com/Parassharmaa/kumoba) | ★5 | desktop-VM | CLI+MCP | sandbox | pixel+a11y | Apache |
 | [localdive](https://github.com/EschatiaLabs/localdive) | ★385 | Windows+Mac+Linux | MCP | local | pixel+voice | Apache |
