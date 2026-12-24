@@ -42,6 +42,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Updraft](https://github.com/supunsandeepa97/updraft) | ★0 | Windows | voice+text | local&nbsp;app,&nbsp;Gemini&nbsp;API&nbsp;key | a11y+pixel | MIT |
 | [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) | ★169 | Mac | — | — | pixel | MIT |
 | [Windive](https://github.com/keinemhier1-sys/windive) | ★0 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
+| [Wingsuit&nbsp;by&nbsp;Dalton](https://github.com/dalton-hq/wingsuit) | ★2 | Mac | voice+text+MCP | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
 
 *Number of GitHub stars as of 12/17/2026.*
 
