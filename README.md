@@ -19,6 +19,7 @@ Highly opinionated, focus on quality vs quantity.
 | [gripui](https://github.com/DO-SAY-GO/gripui) | ★0 | Chrome+Firefox | CLI+MCP | — | structured | Proprietary |
 | [Heliox&nbsp;OS](https://github.com/VyomKulshrestha/Heliox-OS) | ★70 | Windows+Mac+Linux | voice+text+MCP | local | a11y+OCR | MIT |
 | [ibara](https://github.com/MayberryDT/ibara) | ★15 | Linux | MCP | tailscale | — | MIT |
+| [Jester](https://github.com/Projectmonetspace/Jester) | ★0 | Windows+Linux+Mac+Android | app+CLI | local | a11y+pixel | Apache-2.0 |
 | [kumoba](https://github.com/Parassharmaa/kumoba) | ★5 | desktop-VM | CLI+MCP | sandbox | pixel+a11y | Apache |
 | [localdive](https://github.com/EschatiaLabs/localdive) | ★385 | Windows+Mac+Linux | MCP | local | pixel+voice | Apache |
 | [Lookma](https://github.com/liuyoshio/lookma) | ★2 | Mac | MCP+voice | — | a11y | MIT |
