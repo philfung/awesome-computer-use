@@ -18,6 +18,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Glass](https://github.com/Ntarasiuk/glass) | ★285 | Mac+Windows+Linux | MCP | — | pixel+a11y | MIT |
 | [gripui](https://github.com/DO-SAY-GO/gripui) | ★0 | Chrome+Firefox | CLI+MCP | — | structured | Proprietary |
 | [Heliox&nbsp;OS](https://github.com/VyomKulshrestha/Heliox-OS) | ★70 | Windows+Mac+Linux | voice+text+MCP | local | a11y+OCR | MIT |
+| [HeliumDive](https://github.com/yhs0719yhs/heliumdive-app) | ★0 | Windows | voice+text | local | a11y+pixel | MIT |
 | [ibara](https://github.com/MayberryDT/ibara) | ★15 | Linux | MCP | tailscale | — | MIT |
 | [Jester](https://github.com/Projectmonetspace/Jester) | ★1 | Windows+Linux+Mac+Android | app+CLI | local | a11y+pixel | Apache-2.0 |
 | [kumoba](https://github.com/Parassharmaa/kumoba) | ★5 | desktop-VM | CLI+MCP | sandbox | pixel+a11y | Apache |
