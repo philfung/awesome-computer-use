@@ -33,6 +33,7 @@ Highly opinionated, focus on quality vs quantity.
 | [Openwork](https://github.com/accomplish-ai/coworker) | ★10,756 | desktop | — | — | — | MIT |
 | [optics-framework](https://github.com/mozarkai/optics-framework) | ★605 | mobile+web+TV | MCP | real-devices | pixel | Apache |
 | [PC&nbsp;Place](https://pc.place/guides/e2b-desktop-on-pc-place?utm_source=philfung-awesome-computer-use&utm_campaign=desktop) | — | Linux&nbsp;desktop-VM | REST+MCP+E2B&nbsp;Desktop&nbsp;SDK | cloud | pixel | Proprietary |
+| [phone-pilot](https://github.com/jpkbmmm-hue/phone-pilot) | ★0 | Android | Claude&nbsp;app+CLI | on-device | a11y+pixel | MIT |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent) | ★6 | Windows | — | — | a11y+OCR | Apache |
 | [Skydiving&nbsp;Windows](https://github.com/morningstarnasser/skydiving-windows) | ★1 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
 | [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
