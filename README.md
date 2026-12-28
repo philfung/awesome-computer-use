@@ -12,6 +12,7 @@ Highly opinionated, focus on quality vs quantity.
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | ★5 | Linux+Windows+Mac | MCP+CLI | local | a11y+DOM+pixel | MIT |
 | [DeskHawk](https://github.com/zakky8/deskhawk) | ★2 | Windows | CLI+skill+MCP | local | a11y+OCR | MIT&nbsp;or&nbsp;Apache-2.0 |
 | [deskwright](https://github.com/tristanmuzzu/deskwright) | ★14 | Linux | MCP | local | a11y | Apache |
+| [Duta&nbsp;(Mobile&nbsp;Agent)](https://github.com/DharanesshMD/mobile-agent) | ★0 | Android | voice+text+MCP | self-hosted | a11y+pixel | MIT |
 | [easi.run](https://github.com/julianosig/easi.run) | ★210 | Chrome | MCP+REST | self-hosted | — | AGPL |
 | [ESP32&nbsp;iPhone&nbsp;Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | ★6,231 | iPhone | — | local&nbsp;real&nbsp;phone | pixel | MIT |
 | [Fazm](https://github.com/mediar-ai/fazm) | ★359 | Mac | voice | — | a11y | MIT |
