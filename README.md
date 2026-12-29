@@ -37,6 +37,7 @@ Highly opinionated, focus on quality vs quantity.
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent) | ★6 | Windows | — | — | a11y+OCR | Apache |
 | [ru-open-skydive](https://github.com/uniteonline/ru-open-skydive) | ★0 | Windows | voice+text | local&nbsp;or&nbsp;cloud | Win32+pixel | MIT |
 | [Skydiving&nbsp;Windows](https://github.com/morningstarnasser/skydiving-windows) | ★1 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
+| [SpaceLaunch](https://github.com/RitvikDayal/spacelaunch) | ★2 | Windows+Mac+Linux | voice+text+MCP+CLI | local | a11y+pixel | MIT |
 | [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
 | [starfall](https://github.com/isonlycoolie/starfall) | ★2 | Windows+Mac | voice+text | — | a11y | Apache-2.0 |
 | [Swai](https://github.com/shuwei-ai/swai) | ★72 | HarmonyOS | — | on-device | structured+OCR | Apache |
