@@ -35,9 +35,9 @@ Highly opinionated, focus on quality vs quantity.
 | [optics-framework](https://github.com/mozarkai/optics-framework) | ★605 | mobile+web+TV | MCP | real-devices | pixel | Apache |
 | [PC&nbsp;Place](https://pc.place/guides/e2b-desktop-on-pc-place?utm_source=philfung-awesome-computer-use&utm_campaign=desktop) | — | Linux&nbsp;desktop-VM | REST+MCP+E2B&nbsp;Desktop&nbsp;SDK | cloud | pixel | Proprietary |
 | [POK-Agent](https://github.com/Acekorneya/POK-Agent) | ★6 | Windows | — | — | a11y+OCR | Apache |
-| [ru-open-skydive](https://github.com/uniteonline/ru-open-skydive) | ★0 | Windows | voice+text | local&nbsp;or&nbsp;cloud | Win32+pixel | MIT |
+| [ru-open-skydive](https://github.com/uniteonline/ru-open-skydive) | ★1 | Windows | voice+text | local&nbsp;or&nbsp;cloud | Win32+pixel | MIT |
 | [Skydiving&nbsp;Windows](https://github.com/morningstarnasser/skydiving-windows) | ★1 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
-| [SpaceLaunch](https://github.com/RitvikDayal/spacelaunch) | ★2 | Windows+Mac+Linux | voice+text+MCP+CLI | local | a11y+pixel | MIT |
+| [SpaceLaunch](https://github.com/RitvikDayal/spacelaunch) | ★7 | Windows+Mac+Linux | voice+text+MCP+CLI | local | a11y+pixel | MIT |
 | [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
 | [starfall](https://github.com/isonlycoolie/starfall) | ★2 | Windows+Mac | voice+text | — | a11y | Apache-2.0 |
 | [Swai](https://github.com/shuwei-ai/swai) | ★72 | HarmonyOS | — | on-device | structured+OCR | Apache |
@@ -47,7 +47,7 @@ Highly opinionated, focus on quality vs quantity.
 | [TODO&nbsp;for&nbsp;AI](https://github.com/todoforai/edge) | ★86 | browser | extension | local | — | MIT |
 | [Universal&nbsp;Computer&nbsp;Use](https://github.com/betoxf/universal-computer-use) | ★4 | Mac | MCP | local&nbsp;background | a11y | Apache |
 | [Updraft](https://github.com/supunsandeepa97/updraft) | ★0 | Windows | voice+text | local&nbsp;app,&nbsp;Gemini&nbsp;API&nbsp;key | a11y+pixel | MIT |
-| [urPal](https://github.com/Sh1fuIs/urPal) | ★19 | Windows | voice+text | local&nbsp;app,&nbsp;Gemini&nbsp;API&nbsp;key | a11y+pixel | GPL-3.0 |
+| [urPal](https://github.com/Sh1fuIs/urPal) | ★24 | Windows | voice+text | local&nbsp;app,&nbsp;Gemini&nbsp;API&nbsp;key | a11y+pixel | GPL-3.0 |
 | [Velo](https://github.com/Cogit-prog/velo) | ★0 | Mac+iPad | voice+text | local&nbsp;app,&nbsp;Claude&nbsp;Code | a11y+pixel | MIT |
 | [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) | ★169 | Mac | — | — | pixel | MIT |
 | [Windive](https://github.com/keinemhier1-sys/windive) | ★0 | Windows | voice+text | local&nbsp;or&nbsp;cloud | a11y+pixel | MIT |
