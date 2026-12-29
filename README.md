@@ -8,6 +8,7 @@ Highly opinionated, focus on quality vs quantity.
 |---|---|---|---|---|---|---|
 | [Agent&nbsp;QA](https://github.com/vostride/agent-qa) | ★841 | web+mobile | test-harness | — | — | FSL |
 | [Aglit](https://github.com/Aglit-AI/monorepo) | ★7 | Mac+Windows | CLI+skill | real&nbsp;computers | — | AGPL+Apache (open&nbsp;core) |
+| [barohae](https://github.com/lsszz2100/barohae) | ★5 | Windows | voice+text | local | a11y+pixel | MIT |
 | [computer-use-linux](https://github.com/m3lonxd/computer-use-linux) | ★14 | Linux+Windows+Mac | MCP+CLI+HTTP | local | a11y+pixel | MIT |
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini) | ★5 | Linux+Windows+Mac | MCP+CLI | local | a11y+DOM+pixel | MIT |
 | [DeskHawk](https://github.com/zakky8/deskhawk) | ★2 | Windows | CLI+skill+MCP | local | a11y+OCR | MIT&nbsp;or&nbsp;Apache-2.0 |
