@@ -40,6 +40,7 @@ Highly opinionated, focus on quality vs quantity.
 | [SpaceO](https://github.com/ParthJadhav/SpaceO) | ★144 | Mac | CLI+MCP | on-device | a11y+vision | MIT |
 | [starfall](https://github.com/isonlycoolie/starfall) | ★2 | Windows+Mac | voice+text | — | a11y | Apache-2.0 |
 | [Swai](https://github.com/shuwei-ai/swai) | ★72 | HarmonyOS | — | on-device | structured+OCR | Apache |
+| [Tapopus](https://github.com/jpkbmmm-hue/tapopus) | ★0 | Android | Claude&nbsp;app+CLI | on-device | a11y+pixel | MIT |
 | [TestMu&nbsp;Embody](https://github.com/LambdaTest/embody) | ★109 | iOS+Android+Mac+Linux | MCP | cloud | pixel+a11y | Apache |
 | [Thursday](https://github.com/cgoinglove/thursday-agent) | ★60 | Mac | voice | — | — | MIT |
 | [TODO&nbsp;for&nbsp;AI](https://github.com/todoforai/edge) | ★86 | browser | extension | local | — | MIT |
