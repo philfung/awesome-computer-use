@@ -44,6 +44,7 @@ Highly opinionated, focus on quality vs quantity.
 ## Papers
 | Name | Date | Citations | Code | Authors |
 |---|---|---|---|---|
+| [TickCUA:&nbsp;A&nbsp;Real-Time&nbsp;Computer-Use&nbsp;Agent&nbsp;with&nbsp;0.2M&nbsp;Parameters](https://arxiv.org/abs/2612.44286) | 12/26 | — | ([code](https://huggingface.co/sungguk/TickCUA-0.2M))&nbsp;([project](https://sunggukcha.github.io/tickcua/)) | Sungguk&nbsp;Cha |
 | [WebHarbor:&nbsp;Docking&nbsp;Real&nbsp;Websites&nbsp;for&nbsp;Evolving&nbsp;GUI&nbsp;Agent&nbsp;Environments](https://arxiv.org/abs/2611.03634) | 11/26 | — | ([code](https://github.com/aiming-lab/WebHarbor)) | UNC-Chapel&nbsp;Hill,&nbsp;Microsoft&nbsp;et&nbsp;al. |
 | [ClawBench:&nbsp;Can&nbsp;AI&nbsp;Agents&nbsp;Complete&nbsp;Everyday&nbsp;Online&nbsp;Tasks?](https://arxiv.org/abs/2604.08523) | 04/26 | ★56 | ([code](https://github.com/reacher-z/ClawBench))&nbsp;([project](https://claw-bench.com/)) | UBC,&nbsp;Vector&nbsp;Institute,&nbsp;UWaterloo |
 | [OpenCUA:&nbsp;Open&nbsp;Foundations&nbsp;for&nbsp;Computer-Use&nbsp;Agents](https://arxiv.org/abs/2508.09123) | 08/25 | ★314 | ([code](https://github.com/xlang-ai/OpenCUA))&nbsp;([project](https://opencua.xlang.ai/)) | HKU,&nbsp;XLANG&nbsp;Lab |
